@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <meta name="theme-color" content="#090611">
+  <title>For Someone Special</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="intro" class="screen intro">
+    <canvas id="introCanvas"></canvas>
+    <div class="intro-content">
+      <div class="tiny">A LITTLE SOMETHING FOR YOU</div>
+      <h1>I made a tiny universe<br>with you in mind.</h1>
+      <button id="enterBtn">Open it ♡</button>
+    </div>
+  </div>
+
+  <main id="app" class="screen app hidden">
+    <div class="bg-glow"></div>
+    <canvas id="spaceCanvas"></canvas>
+
+    <header>
+      <p class="eyebrow">A PLACE I MADE FOR YOU</p>
+      <h1>Maybe you're the<br>prettiest part of my day.</h1>
+      <p class="sub">There are a few little things I wanted to say.</p>
+    </header>
+
+    <section class="universe" id="universe">
+      <svg class="lines" viewBox="0 0 1000 600" preserveAspectRatio="none">
+        <path d="M500 300 C400 260 270 180 145 120"/>
+        <path d="M500 300 C380 300 250 300 95 300"/>
+        <path d="M500 300 C400 350 270 430 145 480"/>
+        <path d="M500 300 C600 260 730 180 855 120"/>
+        <path d="M500 300 C620 300 750 300 905 300"/>
+        <path d="M500 300 C600 350 730 430 855 480"/>
+      </svg>
+
+      <div class="core" id="core">
+        <span>♡</span>
+        <small>you</small>
+      </div>
+
+      <button class="orbit o1" data-card="0"><span>✦</span><small>first thought</small></button>
+      <button class="orbit o2" data-card="1"><span>☼</span><small>your smile</small></button>
+      <button class="orbit o3" data-card="2"><span>↗</span><small>little things</small></button>
+      <button class="orbit o4" data-card="3"><span>❀</span><small>favorite feeling</small></button>
+      <button class="orbit o5" data-card="4"><span>∞</span><small>one secret</small></button>
+      <button class="orbit o6" data-card="5"><span>♡</span><small>for you</small></button>
+    </section>
+
+    <p id="hint" class="hint">Tap any little star.</p>
+
+    <section class="final">
+      <button id="beamBtn" class="beam-btn">
+        <span>There is one more thing…</span>
+        <b>✦</b>
+      </button>
+    </section>
+  </main>
+
+  <div id="modal" class="modal hidden">
+    <div class="modal-backdrop"></div>
+    <article class="letter">
+      <button id="closeModal" class="close">×</button>
+      <div id="letterArt" class="letter-art"></div>
+      <p id="letterTag" class="letter-tag"></p>
+      <h2 id="letterTitle"></h2>
+      <p id="letterText"></p>
+      <button id="nextCard" class="next">Next ♡</button>
+    </article>
+  </div>
+
+  <div id="ending" class="ending hidden">
+    <canvas id="endCanvas"></canvas>
+    <div class="ending-text">
+      <p>OUT OF ALL THE LITTLE THINGS</p>
+      <h2>I think my favorite<br>is simply you.</h2>
+      <span>— from someone who hopes this made you smile ♡</span>
+      <button id="againBtn">See it again</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
